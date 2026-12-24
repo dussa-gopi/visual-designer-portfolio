@@ -107,8 +107,21 @@ footer{text-align:center;padding:28px 24px calc(28px + env(safe-area-inset-botto
 @media(max-width:600px){.grid,.skills,.tools,.steps{grid-template-columns:1fr}section{padding:56px 20px}}
 .lg2{margin-top:20px}
 @media(max-width:600px){
-.card .cover{height:170px;overflow:hidden;position:relative}
-.card .in{position:relative;z-index:1}
+.card .cover{
+  height:auto;
+  aspect-ratio:16/9;
+  overflow:hidden;
+}
+.card .cover img{
+  width:100%;
+  height:100%;
+  object-fit:contain;
+  display:block;
+}
+.card .in{
+  position:relative;
+  padding:20px 22px 24px;
+}
 }
 .ab-row{display:grid;gap:24px;max-width:100%;margin:0 0 28px}
 .ab-row>*{min-width:0}
@@ -564,6 +577,7 @@ so it stays strong and visible on sportswear, equipment, flags and screens.</p> 
   <div class="pimg"><img src="images/social-cover.jpg" alt="Social media cover" onerror="this.remove()"></div>
 
   
+  <div class="eyebrow">SOCIIAL MEDIA</div>
   <h1>Social Media Posts</h1>
   <p>Creative visuals for social platforms, designed to capture attention and communicate clearly.</p>
 
@@ -694,6 +708,7 @@ so it stays strong and visible on sportswear, equipment, flags and screens.</p> 
 </main>
 <main class="proj" id="p-marketing" hidden>
   <div class="sp-block">
+    <div class="eyebrow">MARKETING</div>
   <h1>Marketing Visuals</h1>
   <p>Campaign visuals that present offers, promote products, and support marketing goals.</p>
 
@@ -747,7 +762,8 @@ so it stays strong and visible on sportswear, equipment, flags and screens.</p> 
 
   <div class="pimg"><img src="images/digital-ads-cover.jpg" alt="Digital ads cover"></div>
 
-<h1>Digital Ads</h1>
+    <div class="eyebrow">DIGITAL ADS</div>
+  <h1>Digital Ads</h1>
   <p>Attention-focused ads that deliver a clear message across digital platforms.</p>
 
   <div class="sp-block">
